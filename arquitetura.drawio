@@ -1,0 +1,60 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="EmxzCJ2SYo_i9PqmHTjS">
+    <mxGraphModel dx="1286" dy="742" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="orcV8EkLt3r6D4B1vsqo-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;labelWidth=9;labelPosition=center;verticalLabelPosition=top;align=center;verticalAlign=bottom;" value="&lt;h1 style=&quot;margin-top: 0px; padding-top: 0px; padding-bottom: 0px; margin-bottom: 0px;&quot;&gt;&lt;font style=&quot;font-size: 20px; line-height: 0%;&quot;&gt;AWS&lt;/font&gt;&lt;/h1&gt;" vertex="1">
+          <mxGeometry height="370" width="480" x="156" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="orcV8EkLt3r6D4B1vsqo-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Actor" vertex="1">
+          <mxGeometry height="60" width="30" x="30" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="orcV8EkLt3r6D4B1vsqo-2" parent="1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ec2;" value="EC2&lt;div&gt;FastAPI&lt;/div&gt;" vertex="1">
+          <mxGeometry height="78" width="78" x="180" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="orcV8EkLt3r6D4B1vsqo-3" parent="1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.lambda;" value="Lambda" vertex="1">
+          <mxGeometry height="78" width="78" x="510" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="orcV8EkLt3r6D4B1vsqo-4" parent="1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#7AA116;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.s3;" value="S3" vertex="1">
+          <mxGeometry height="78" width="78" x="350" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="orcV8EkLt3r6D4B1vsqo-5" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="HTTP">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="80" y="208.5" as="sourcePoint" />
+            <mxPoint x="150" y="208.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="orcV8EkLt3r6D4B1vsqo-6" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="Upload&amp;nbsp;&lt;div&gt;da&lt;/div&gt;&lt;div&gt;Imagem&lt;/div&gt;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="270" y="208.5" as="sourcePoint" />
+            <mxPoint x="340" y="208.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="orcV8EkLt3r6D4B1vsqo-7" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="Evento">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="433" y="208.5" as="sourcePoint" />
+            <mxPoint x="503" y="208.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="orcV8EkLt3r6D4B1vsqo-8" parent="1" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;strokeWidth=1;align=center;outlineConnect=0;dashed=0;outlineConnect=0;shape=mxgraph.aws3d.ebs2;fillColor=#ECECEC;strokeColor=#5E5E5E;aspect=fixed;strokeColor2=#292929;" value="EBS&lt;div&gt;Volume&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="92" x="250" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="orcV8EkLt3r6D4B1vsqo-17" edge="1" parent="1" source="orcV8EkLt3r6D4B1vsqo-2" style="endArrow=none;html=1;rounded=0;curved=0;" target="orcV8EkLt3r6D4B1vsqo-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="330" />
+            </Array>
+            <mxPoint x="211" y="280" as="sourcePoint" />
+            <mxPoint x="210.004118" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="orcV8EkLt3r6D4B1vsqo-19" connectable="0" parent="orcV8EkLt3r6D4B1vsqo-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Volume&lt;div&gt;Anexado&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0179" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
